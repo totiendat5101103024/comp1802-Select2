@@ -1,0 +1,211 @@
+body {
+    background-color: whitesmoke;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    margin: 0;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    ;
+    background: white;
+    width: 100%;
+    z-index: 1000;
+}
+
+.subTitle {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100px;
+    letter-spacing: -2px;
+    color: grey;
+}
+
+.subTitle img {
+    margin-top: 200px;
+    margin-bottom: -160px;
+    width: 30%;
+}
+
+#hcmueFIT {
+    margin: 0;
+    padding: 0;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+}
+
+.banner img {
+    height: 150px;
+    width: auto;
+    object-fit: contain;
+}
+
+.title {
+    text-align: center;
+    flex: 1;
+}
+
+nav {
+    background: #333;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav a:hover {
+    background: #575757;
+    border-radius: 5px;
+}
+
+section {
+    height: 100vh;
+    padding-top: 60px;
+}
+
+p img {
+    display: flex;
+    margin: 0 auto;
+    height: 100px;
+    padding-top: 50px;
+}
+
+
+#home {
+    background: #e1dede;
+}
+
+#tinhnang {
+    background: #d1d2d3;
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    
+}
+
+.boxModel {
+    /* background: #9da1a2;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 2000px;
+    position: relative;
+    display: flow-root; */
+
+    background: #9da1a2;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    box-sizing: border-box;
+}
+
+
+.boxName {
+    width: inherit;
+    font-weight: bold;
+    font-size: 30px;
+    top: 0;
+}
+
+.boxName span {
+    font-weight: bold;
+    font-size: 25px;
+    color: white;
+    font-style: italic;
+    display: block;
+}
+
+.boxContent {
+    margin-top: 15px;
+}
+
+.boxFlow {
+    border-radius: 8px;
+    background: black;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.boxExample {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.boxExample span {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+    text-align: center;
+    display: block;
+    font-weight: 500;
+}
+
+.noSelect2 {
+    color: red;
+    margin: 10px;
+}
+
+.yesSelect2 {
+    color: green;
+    margin: 10px;
+}
+
+#city-normal {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    height: 40px;
+    box-sizing: border-box;
+    margin: 10px;
+}
+
+#city-select3 {
+    width: 100%;
+}
+
+.select2-container--default .select2-selection--single {
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    box-sizing: border-box;
+    margin: 10px;
+}
+
+.code-example {
+    border-radius: 5px;
+    margin: 20px;
+    width: 90%;
+}
+

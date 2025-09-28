@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select2</title>
+    <link rel="stylesheet" type="text/css" href="/css/stylesheet.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <script src="/js/main.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="banner">
+            <a href="https://hcmue.edu.vn/vi/" target="_blank" id="hcmueLogo">
+                <img src="/img/hcmue logo.png" alt="HCMUE LOGO" style="width: 250px;">
+            </a>
+            <div class="title">
+                <h1>
+                    <span style="color: #0c4874">TRƯỜNG ĐẠI HỌC SƯ PHẠM THÀNH PHỐ HỒ CHÍ MINH</span> <br>
+                    <span style="color: red">Ho Chi Minh City University of Education</span>
+                </h1>
+            </div>
+            <a href="https://fit.hcmue.edu.vn/vn/" target="_blank" id="hcmueFIT">
+                <img src="/img/FIT HCMUE LOGO.png" alt="FIT HCMUE LOGO" style="width: 200px;">
+            </a>
+        </div>
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#teams">Thành viên</a>
+            <a href="#tinhnang">Tính năng</a>
+        </nav>
+    </header>
+
+
+
+
+
+    <section id="home">
+        <h2>Trang chủ</h2>
+        <div class="subTitle">
+            <img src="/img/select2Logo.png" alt="Select2 Logo">
+            <p>Select2</p>
+        </div>
+    </section>
+
+
+
+
+
+    <section id="teams">
+        <h2>Thành viên</h2>
+    </section>
+
+
+
+    <section id="tinhnang">
+        <h2>Tính năng</h2>
+        <div class="box-container">
+            <div class="boxModel">
+                <div class="boxName">
+                    Enhancing native selects with search
+                    <span>Cải thiện lựa chọn bằng cách tìm kiếm</span>
+                </div>
+                <div class="boxContent">
+                    <div class="boxFlow">
+                        <span>Chức năng này cải thiện trải nghiệm người dùng bằng cách thêm hộp tìm kiếm vào danh sách
+                            dropdown.
+                            Thay vì phải cuộn qua một danh sách dài các tùy chọn, người dùng có thể gõ từ khóa để lọc và
+                            tìm
+                            kiếm nhanh chóng.</span>
+                    </div>
+                </div>
+                <div class="boxExample">
+                    <span class="noSelect2">Không có Select2</span>
+                    <select name="City" id="city-normal">
+                        <option value="HCM">TP.Hồ Chí Minh</option>
+                        <option value="HN">Hà Nội</option>
+                        <option value="ĐN">Đà Nẵng</option>
+                        <option value="CT">Cần Thơ</option>
+                        <option value="HUE">Huế</option>
+                    </select>
+                    <span class="yesSelect2">Có Select2</span>
+                    <select name="City" id="city-select2">
+                        <!-- 
+                    <option value="HCM">TP.Hồ Chí Minh</option>
+                    <option value="HN">Hà Nội</option>
+                    <option value="ĐN">Đà Nẵng</option>
+                    <option value="CT">Cần Thơ</option>
+                    <option value="HUE">Huế</option> 
+                    -->
+                    </select>
+                    <div class="boxCodeExample">
+                        <img src="/img/code1-example.png" class="code-example">
+                    </div>
+                    <div class="boxCodeExample">
+                        <img src="/img/code1.1-example.png" class="code-example">
+                    </div>
+                </div>
+            </div>
+
+            <div class="boxModel">
+                <div class="boxName">
+                    Enhancing native selects with a better multi-select interface
+                    <span>Chọn nhiều lựa chọn từ danh sách</span>
+                </div>
+                <div class="boxContent">
+                    <div class="boxFlow">
+                        <span>Chức năng select với thuộc tính multiple cho phép chọn nhiều tùy chọn từ một danh sách
+                            tĩnh.
+                            Select2 biến đổi điều này thành một giao diện động.
+                        </span>
+                    </div>
+                </div>
+                <div class="boxExample">
+                    <span class="noSelect2">Không có Select2</span>
+                    <select name="City" id="city-normal">
+                        <option value="HCM">TP.Hồ Chí Minh</option>
+                        <option value="HN">Hà Nội</option>
+                        <option value="ĐN">Đà Nẵng</option>
+                        <option value="CT">Cần Thơ</option>
+                        <option value="HUE">Huế</option>
+                    </select>
+                    <span class="yesSelect2">Có Select2</span>
+
+                    <select name="City" id="city-select3" multiple="multi-select">
+                        <option value="HCM">TP.Hồ Chí Minh</option>
+                        <option value="HN">Hà Nội</option>
+                        <option value="ĐN">Đà Nẵng</option>
+                        <option value="CT">Cần Thơ</option>
+                        <option value="HUE">Huế</option>
+                    </select>
+
+                    <div class="boxCodeExample">
+                        <img src="/img/code2-example.PNG" class="code-example">
+                    </div>
+                    <div class="boxCodeExample">
+                        <img src="/img/code2.2-example.png" class="code-example">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+</body>
+
+</html>
